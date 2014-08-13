@@ -5,4 +5,5 @@ Tutorial linked to [this video Youtube](https://www.youtube.com/watch?v=UrUirVYB
 **Requirements**
 - A PC with Windows
 - A Raspberry pi with a SD Card
+- A wifi adapter compatible Raspberry pi
 - Some knowledge of linux
