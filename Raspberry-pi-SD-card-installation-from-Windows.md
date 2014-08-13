@@ -11,7 +11,7 @@
 * Click on write (`Write successfull`, ok it's done)
 
 ## Raspbian Configuration
-On first start  
+Switch on your Raspberry Pi  
 * Put `Enter` on `Expand Filesytem`
 * Change `Internationalisation Options` if needed
 * Quit and reboot
