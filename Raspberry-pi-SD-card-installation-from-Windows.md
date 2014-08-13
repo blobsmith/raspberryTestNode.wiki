@@ -1,5 +1,3 @@
-# Create the file system
-
 ## Write the SD Card
 * Check the list of SD Cards compatible with the Raspberry pi ([http://elinux.org/RPi_SD_cards](http://elinux.org/RPi_SD_cards))
 * Download Raspbian ([http://www.raspberrypi.org/downloads/](http://www.raspberrypi.org/downloads/))
