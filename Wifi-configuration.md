@@ -59,6 +59,6 @@ Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `su
 `ping -c 1 www.raspberrypi.org`  
 
 **Warning:**  
-* If there is a syntax error in your files, it can appear `/sbin/wpa_supplicant daemon failed to start` when raspbian try to load the network's configuration.  
-* If there is a syntax error in your wifi key, you will see `Operation not permitted`.  
-* In these to cases you will see `No DHCPOFFERS received.`.  
+* If there is a syntax error in your files, it can appear **/sbin/wpa_supplicant daemon failed to start** when raspbian try to load the network's configuration.  
+* If there is a syntax error in your wifi key, you will see **Operation not permitted**.  
+* In these to cases you will see **No DHCPOFFERS received.**.  
