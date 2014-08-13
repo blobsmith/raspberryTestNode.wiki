@@ -2,28 +2,26 @@
 **Requirements**
 A Raspberry pi with Raspbian installed
 
-Go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported
+Go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported  
 
 ## install the wifi specific driver
-Tape the command below to get your version number of Raspbian.
-
+Tape the command below to get your version number of Raspbian.  
 `uname -a` (for me I keep #691)
 
 Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search `#691`.  
 For me it correspond to the file name 8188eu-20140616.tar.gz.
 
-Connect a network cable to the Raspberry pi for this command.
+Connect a network cable to the Raspberry pi for this command.  
+`wget https://dl.dropboxusercontent.com/u/80256631/8188eu-20140616.tar.gz`  
 
-`wget https://dl.dropboxusercontent.com/u/80256631/8188eu-20140616.tar.gz`
+You can disconnect your cable now.  
 
-You can disconnect your cable now.
-
-`tar -xvzf 8188eu-20140616.tar.gz`
-`sudo install -p -m 644 8188eu.ko /lib/modules/3.12.22+/kernel/drivers/net/wireless`
+`tar -xvzf 8188eu-20140616.tar.gz`  
+`sudo install -p -m 644 8188eu.ko /lib/modules/3.12.22+/kernel/drivers/net/wireless`  
 
 ### Plugin activation
-`sudo depmod -a`
-`sudo modprobe 8188eu`
+`sudo depmod -a  
+sudo modprobe 8188eu`  
 
 ## wifi configuration
 
