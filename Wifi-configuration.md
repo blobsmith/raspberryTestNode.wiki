@@ -55,7 +55,7 @@ This configuration is for wifi with WPA key (be careful to case sensitive).
 ## Wifi check
 You can now start the wifi.  
 `sudo reboot`  
-Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `sudo ifdown wlan0`  
+Otherwise you can just enabled wifi with (`sudo ifup wlan0`) and disabled with (`sudo ifdown wlan0`)  
 
 **Check if it works**  
 `ping -c 1 www.raspberrypi.org`  
