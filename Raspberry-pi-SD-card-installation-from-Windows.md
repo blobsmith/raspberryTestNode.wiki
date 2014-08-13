@@ -1,6 +1,6 @@
 **Requirements:**  
 * A PC with Windows installed.
-* An internet network access.
+* Internet access.
 * A Raspberry pi.
 * A SD Card.
 
