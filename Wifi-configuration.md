@@ -23,7 +23,7 @@ You can tap this 2 lines to activate the plugin.
 `sudo depmod -a`  
 `sudo modprobe 8188eu`  
 
-## wifi configuration
+## Wifi configuration
 
 ### Edit the file /etc/network/interfaces
 Edit the network interface to enable the wifi (wlan0)  
@@ -50,7 +50,7 @@ This configuration is for wifi with WPA key (be careful to case sensitive).
 	`psk="MY_WPA_KEY"`  
 `}`  
 
-## wifi check
+## Wifi check
 You can now start the wifi.  
 `sudo reboot`  
 Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `sudo ifdown wlan0`  
