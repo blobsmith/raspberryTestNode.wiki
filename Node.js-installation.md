@@ -1,1 +1,33 @@
-.
+## update linux
+sudo apt-get update
+sudo apt-get upgrade
+- Wait a very long time...
+
+
+## Install npm (Node packaged modules, https://www.npmjs.org/)
+sudo apt-get install npm
+
+
+## Install nvm (Node Version Manager, https://github.com/creationix/nvm)
+git clone https://github.com/creationix/nvm.git ~/.nvm
+sudo nano ~/.bashrc
+- add the line "source ~/.nvm/nvm.sh" at the end of the file.
+sudo nano ~/.profile
+- add the line "source ~/.nvm/nvm.sh" at the end of the file.
+sudo reboot
+
+## Check if installation work
+npm -v
+- Should return you version of npm installed (for me 1.1.4)
+
+nvm --version
+- Should return you version of nvm installed (for me 0.13.1)
+
+## Install Node.js
+- You can see all available version of node js at this url http://nodejs.org/dist/
+  When you click on http://nodejs.org/dist/v0.10.26/, you can see that it was 
+  compiled for the raspberry pi (you can see the file: node-v0.10.26-linux-arm-pi.tar.gz)
+
+- install node.js recent version to upgrade npm
+nvm install 0.10.26
+npm update -g npm
