@@ -5,9 +5,11 @@ A Raspberry pi with Raspbian installed
 Go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported
 
 ## install the wifi specific driver
-`uname -a (for me I keep 22+ #691)`
-Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search "#691"
-It correspond to the file name "8188eu-20140616.tar.gz" (for me...)
+Tape the command below to get your version number of Raspbian.
+`uname -a` (for me I keep #691)
+
+Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search `#691`
+It correspond to the file name 8188eu-20140616.tar.gz (for me...)
 
 Connect a network cable to the Raspberry pi for this command
 `wget https://dl.dropboxusercontent.com/u/80256631/8188eu-20140616.tar.gz`
