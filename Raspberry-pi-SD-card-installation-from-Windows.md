@@ -1,5 +1,6 @@
 # Create the file system
 
+## Write the SD Card
 * Check the list of SD Cards compatible with the Raspberry pi ([http://elinux.org/RPi_SD_cards](http://elinux.org/RPi_SD_cards))
 * Download Raspbian ([http://www.raspberrypi.org/downloads/](http://www.raspberrypi.org/downloads/))
 * Download Win32DiskImager ([http://sourceforge.net/projects/win32diskimager/](http://sourceforge.net/projects/win32diskimager/))
@@ -10,7 +11,7 @@
 * Select the disk drive to write Raspbian image (Where you inserted your SD Card)
 * Click on write (`Write successfull`, ok it's done)
 
-## Raspbian Configuration
+## Raspbian configuration
 Switch on your Raspberry Pi  
 * Put `Enter` on `Expand Filesytem`
 * Change `Internationalisation Options` if needed
