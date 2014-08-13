@@ -30,12 +30,12 @@ Edit the network interface to enable wifi (wlan0)
 `sudo nano /etc/network/interfaces`  
 
 You can find the content of my interfaces file below.  
-`auto lo  
+`auto lo`  
 
-iface lo inet loopback  
-iface eth0 inet dhcp  
+`iface lo inet loopback  
+iface eth0 inet dhcp`  
 
-auto wlan0  
+`auto wlan0  
 iface wlan0 inet dhcp  
 wpa-conf /etc/wpa.conf`  
 
