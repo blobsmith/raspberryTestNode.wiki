@@ -60,6 +60,6 @@ Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `su
 
 
 **Warning:**  
-1. if there is a syntax error in your files, it can appear "/sbin/wpa_supplicant daemon failed to start" when raspbian try to load the network's configuration.
-1. if there is a syntax error in your wifi key, you will see "Operation not permitted" 
-1. In these to case you will see "No DHCPOFFERS received."
+1. if there is a syntax error in your files, it can appear `/sbin/wpa_supplicant daemon failed to start` when raspbian try to load the network's configuration.  
+1. if there is a syntax error in your wifi key, you will see `Operation not permitted`  
+1. In these to case you will see `No DHCPOFFERS received.`  
