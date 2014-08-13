@@ -29,6 +29,7 @@ sudo modprobe 8188eu`
 Edit the network interface to enable wifi (wlan0)  
 `sudo nano /etc/network/interfaces`  
 
+You can find the content of my interfaces file below.  
 `auto lo  
 
 iface lo inet loopback  
@@ -40,7 +41,8 @@ wpa-conf /etc/wpa.conf`
 
 ### File /etc/wpa.conf
 `sudo nano /etc/wpa.conf`  
-this configuration is for wifi with WPA key (be careful to case sensitive)
+You can find the content of my wpa.conf file below.
+This configuration is for wifi with WPA key (be careful to case sensitive).  
 
 `network={  
 	ssid="MY_WIFI_NAME"  
