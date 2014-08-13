@@ -1,5 +1,5 @@
 # Wifi configuration
-**Requirements**  
+**Requirements:**  
 A Raspberry pi with Raspbian installed
 
 Go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported  
