@@ -44,11 +44,11 @@ You can find the content of my interfaces file below.
 You can find the content of my wpa.conf file below.
 This configuration is for wifi with WPA key (be careful to case sensitive).  
 
-`network={  
-	ssid="MY_WIFI_NAME"  
-	key_mgmt=WPA-PSK  
-	psk="MY_WPA_KEY"  
-}`  
+`network={`   
+	`ssid="MY_WIFI_NAME"`  
+	`key_mgmt=WPA-PSK`  
+	`psk="MY_WPA_KEY"`  
+`}`  
 
 ## wifi check
 Start the wifi
