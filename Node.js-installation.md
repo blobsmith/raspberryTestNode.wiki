@@ -1,3 +1,7 @@
+**Requirements:** 
+* A Raspberry pi with Raspbian installed. 
+* An internet access.
+
 ## update linux
 sudo apt-get update
 sudo apt-get upgrade
