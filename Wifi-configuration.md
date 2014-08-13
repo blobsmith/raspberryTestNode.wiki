@@ -1,8 +1,7 @@
 # Wifi configuration
 **Requirements:**  
-A Raspberry pi with Raspbian installed
-
-Go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported  
+* A Raspberry pi with Raspbian installed
+* A wifi adapter compatible with Raspberry pi (go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported)  
 
 ## install the wifi specific driver
 Tape the command below to get your version number of Raspbian.  
