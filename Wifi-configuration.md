@@ -14,21 +14,22 @@ Connect a network cable (with internet access...) to the Raspberry pi for this c
 `wget https://dl.dropboxusercontent.com/u/80256631/8188eu-20140616.tar.gz`  
 
 You can disconnect your cable now.  
-
+Extract and install the downloaded driver.  
 `tar -xvzf 8188eu-20140616.tar.gz`  
 `sudo install -p -m 644 8188eu.ko /lib/modules/3.12.22+/kernel/drivers/net/wireless`  
 
 ### Plugin activation
+You can tap this 2 lines to activate the plugin.  
 `sudo depmod -a`  
 `sudo modprobe 8188eu`  
 
 ## wifi configuration
 
 ### Edit the file /etc/network/interfaces
-Edit the network interface to enable wifi (wlan0)  
+Edit the network interface to enable the wifi (wlan0)  
 `sudo nano /etc/network/interfaces`  
 
-You can find the content of my interfaces file below.  
+You can find the content of my interface file below.  
 `auto lo`  
 
 `iface lo inet loopback`  
@@ -50,15 +51,14 @@ This configuration is for wifi with WPA key (be careful to case sensitive).
 `}`  
 
 ## wifi check
-Start the wifi
-`sudo reboot`
-Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `sudo ifdown wlan0`
+You can now start the wifi.  
+`sudo reboot`  
+Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `sudo ifdown wlan0`  
 
 **Check if it works**  
-`ping -c 1 www.raspberrypi.org`
-
+`ping -c 1 www.raspberrypi.org`  
 
 **Warning:**  
 1. if there is a syntax error in your files, it can appear `/sbin/wpa_supplicant daemon failed to start` when raspbian try to load the network's configuration.  
-1. if there is a syntax error in your wifi key, you will see `Operation not permitted`  
-1. In these to case you will see `No DHCPOFFERS received.`  
+1. if there is a syntax error in your wifi key, you will see `Operation not permitted`.  
+1. In these to cases you will see `No DHCPOFFERS received.`.  
