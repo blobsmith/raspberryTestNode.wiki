@@ -55,11 +55,11 @@ Start the wifi
 `sudo reboot`
 Otherwise you can just enabled wifi with `sudo ifup wlan0` and disabled with `sudo ifdown wlan0`
 
-**Check if it works**
+**Check if it works**  
 `ping -c 1 www.raspberrypi.org`
 
 
-**Warning:**
+**Warning:**  
 1. if there is a syntax error in your files, it can appear "/sbin/wpa_supplicant daemon failed to start" when raspbian try to load the network's configuration.
 1. if there is a syntax error in your wifi key, you will see "Operation not permitted" 
 1. In these to case you will see "No DHCPOFFERS received."
