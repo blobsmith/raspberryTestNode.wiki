@@ -1,8 +1,9 @@
 _(usb adapter TP-Link TL-WN725N)_  
 
 **Requirements:**  
-* A Raspberry pi with Raspbian installed
-* A wifi adapter compatible with Raspberry pi (go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported)  
+* An internet network access.
+* A Raspberry pi with Raspbian installed.
+* A wifi adapter compatible with Raspberry pi (go to http://elinux.org/RPi_USB_Wi-Fi_Adapters for a list of wifi adapter supported).  
 
 ## Install the wifi specific driver
 Tape the command below to get your version number of Raspbian.  
