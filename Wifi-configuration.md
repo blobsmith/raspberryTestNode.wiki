@@ -11,13 +11,13 @@ Tape the command below to get your version number of Raspbian.
 Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search `#691`.  
 For me it correspond to the file name 8188eu-20140616.tar.gz.
 
-Connect a network cable to the Raspberry pi for this command.  
+Connect a network cable (with internet access...) to the Raspberry pi for this command.  
 `wget https://dl.dropboxusercontent.com/u/80256631/8188eu-20140616.tar.gz`  
 
 You can disconnect your cable now.  
 
-`tar -xvzf 8188eu-20140616.tar.gz`  
-`sudo install -p -m 644 8188eu.ko /lib/modules/3.12.22+/kernel/drivers/net/wireless`  
+`tar -xvzf 8188eu-20140616.tar.gz  
+sudo install -p -m 644 8188eu.ko /lib/modules/3.12.22+/kernel/drivers/net/wireless`  
 
 ### Plugin activation
 `sudo depmod -a  
@@ -26,30 +26,27 @@ sudo modprobe 8188eu`
 ## wifi configuration
 
 ### File /etc/network/interfaces
-Edit the network interface to enable wifi (wlan0) dhcp
-sudo nano /etc/network/interfaces 
-copy the content of my file below, without the "---" !!
----------------------------------
-`auto lo`
+Edit the network interface to enable wifi (wlan0)  
+`sudo nano /etc/network/interfaces`  
 
-`iface lo inet loopback`
-`iface eth0 inet dhcp`
+`auto lo  
 
-`auto wlan0`
-`iface wlan0 inet dhcp`
-`wpa-conf /etc/wpa.conf`
-----------------------------------
+iface lo inet loopback  
+iface eth0 inet dhcp  
+
+auto wlan0  
+iface wlan0 inet dhcp  
+wpa-conf /etc/wpa.conf`  
 
 ### File /etc/wpa.conf
-`sudo nano /etc/wpa.conf`
+`sudo nano /etc/wpa.conf`  
 this configuration is for wifi with WPA key (be careful to case sensitive)
 
-`network={
-	ssid="MY_WIFI_NAME"
-	key_mgmt=WPA-PSK
-	psk="MY_WPA_KEY"
-}`
-----------------------------------
+`network={  
+	ssid="MY_WIFI_NAME"  
+	key_mgmt=WPA-PSK  
+	psk="MY_WPA_KEY"  
+}`  
 
 ## wifi check
 Start the wifi
