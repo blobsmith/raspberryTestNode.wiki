@@ -1,4 +1,3 @@
-# Wifi configuration  
 _(usb adapter TP-Link TL-WN725N)_  
 
 **Requirements:**  
