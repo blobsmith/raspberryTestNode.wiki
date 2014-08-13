@@ -2,7 +2,7 @@ Tutorial linked to [this Youtube Video](https://www.youtube.com/watch?v=UrUirVYB
 
 **Requirements**
 - A PC with Windows
-- A Raspberry pi with an SD Card
+- A Raspberry pi with a SD Card
 - Some knowledge of linux
 
 ## List of issues covered in this tutorial:
