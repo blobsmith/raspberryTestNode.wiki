@@ -1,4 +1,4 @@
-## List of issues covered in this tutorial:
+## Summary
 1. [Raspberry pi sd card installation from Windows (Raspbian installation)](https://github.com/blobsmith/raspberryTestNode/wiki/Raspberry-pi-sd-card-installation-from-Windows)
 1. [Wifi configuration](https://github.com/blobsmith/raspberryTestNode/wiki/Wifi-configuration)
 1. [Node.js installation](https://github.com/blobsmith/raspberryTestNode/wiki/Node.js-installation)
