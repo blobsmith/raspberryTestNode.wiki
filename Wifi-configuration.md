@@ -9,7 +9,7 @@ Tape the command below to get your version number of Raspbian.
 
 `uname -a` (for me I keep #691)
 
-Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search `#691`
+Go to http://www.raspberrypi.org/forums/viewtopic.php?p=462982 and search `#691`.
 It correspond to the file name 8188eu-20140616.tar.gz (for me...)
 
 Connect a network cable to the Raspberry pi for this command.
