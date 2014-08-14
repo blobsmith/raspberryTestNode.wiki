@@ -16,10 +16,11 @@ Installez les sous-modules de cloud9.
 **Vous pouvez attendre un très long moment...**  
 
 ## Vérifier que tout fonctionne  
-Get the Raspberry pi IP address to access via another computer (for me it's `192.168.0.15`)  
+Récupérez l'adresse IP du Raspberry pi pour pouvoir y accéder à travers le réseau via via un autre ordinateur   
 `ifconfig wlan0`  
+(pour moi c'est `192.168.0.15`)  
 
-Start cloud9 and listen response on all IP addresses (it could be only the IP address of your Raspberry pi...).  
+Démarrez Cloud9 en le faisant écouter sur n'importe quelle adresse IP (on pourrai stipuler uniquement l'adresse IP du Raspberry pi...).  
 `bin/cloud9.sh -l 0.0.0.0`  
 
-**You can now go in another computer of your local network and access to cloud9 (http://192.168.0.15:3131/, put the IP of your Raspberry PI and not mine!!!).**  
+**Vous pouvez aller maintenant sur un autre ordinateur de votre réseau local pour accéder à Cloud9 (http://192.168.0.15:3131/, tapez l'adresse IP de votre Raspberry PI et non du mien!!!).**  
