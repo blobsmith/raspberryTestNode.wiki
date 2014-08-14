@@ -3,6 +3,7 @@
 * A Raspberry pi with Raspbian installed. 
 * Node.js installed from nvm and NPM updated.
 
+## Install Cloud9  
 Install an old version of node.js in the Raspberry pi to run cloud9.  
 `nvm install 0.8.22`
 
@@ -14,7 +15,7 @@ Get cloud9 from github.
 `npm install`  
 **Wait a very long time...**  
 
-** Check if it works **  
+## Check if it works  
 Get the Raspberry pi IP address to access via another computer (for me it's `192.168.0.15`)  
 `ifconfig wlan0`  
 
