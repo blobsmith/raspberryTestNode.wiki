@@ -9,5 +9,5 @@
 1. [Accueil](https://github.com/blobsmith/raspberryTestNode/wiki/Accueil)
 1. [Installation de la carte SD du Raspberry pi avec Windows (Installation de Raspbian)](https://github.com/blobsmith/raspberryTestNode/wiki/Installation-de-la-carte-SD-du-Raspberry-pi-avec-Windows)
 1. [Configuration du wifi](https://github.com/blobsmith/raspberryTestNode/wiki/Configuration-du-wifi)
-1. [Installation de Node.js](https://github.com/blobsmith/raspberryTestNode/wiki/Node.js-installation)
+1. [Installation de Node.js](https://github.com/blobsmith/raspberryTestNode/wiki/Installation-de-node.js-avec-nvm)
 1. [Installation de Cloud9 IDE](https://github.com/blobsmith/raspberryTestNode/wiki/Cloud9-Ide-installation)
