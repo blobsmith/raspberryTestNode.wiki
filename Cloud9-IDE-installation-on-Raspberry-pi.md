@@ -10,7 +10,7 @@ Install an old version of node.js in the Raspberry pi to run cloud9.
 Get cloud9 from github.  
 `git clone https://github.com/ajaxorg/cloud9.git`
 
-Get cloud9 from github.  
+Install all sub-modules of cloud9.  
 `cd cloud9`  
 `npm install`  
 **Wait a very long time...**  
