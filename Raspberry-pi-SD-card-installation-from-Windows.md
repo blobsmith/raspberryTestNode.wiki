@@ -16,7 +16,7 @@
 * Click on write (`Write successfull`, ok it's done)
 
 ## Raspbian configuration
-Switch on your Raspberry Pi  
+Put the SD carte in the Raspberry pi and switch on your Raspberry Pi  
 * Put `Enter` on `Expand Filesytem`
 * Change `Internationalisation Options` if needed
 * Quit and reboot
