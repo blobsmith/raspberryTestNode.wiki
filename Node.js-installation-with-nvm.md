@@ -2,7 +2,7 @@
 * A Raspberry pi with Raspbian installed. 
 * An internet access.
 
-## update linux
+## Update Raspbian
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 **Wait a very long time...**  
