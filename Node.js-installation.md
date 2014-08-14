@@ -8,17 +8,22 @@
 **Wait a very long time...**  
 
 ## Install npm  
-_(Node packaged modules, [https://www.npmjs.org/](https://www.npmjs.org/))_   
+_(Node packaged modules, [https://www.npmjs.org/](https://www.npmjs.org/))_  
+ 
 `sudo apt-get install npm`  
 
 ## Install nvm  
 _(Node Version Manager, [https://github.com/creationix/nvm](https://github.com/creationix/nvm))_  
+
 Download the last version of nvm from github and put it in the folder `.nvm`.  
 `git clone https://github.com/creationix/nvm.git ~/.nvm`  
+
 `sudo nano ~/.bashrc`  
 **You have to add the line "source ~/.nvm/nvm.sh" at the end of the file.**  
+
 `sudo nano ~/.profile`  
 **You have to add the line "source ~/.nvm/nvm.sh" at the end of the file.**  
+
 `sudo reboot`  
 
 ## Check if installation work
