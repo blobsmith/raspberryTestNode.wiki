@@ -1,21 +1,21 @@
-**Requirements:** 
-* An internet access.
-* A Raspberry pi with Raspbian installed. 
-* Node.js installed from nvm and NPM updated.
+**Pré-requis:** 
+* Un accès internet.
+* Un Raspberry pi avec Raspbian installé. 
+* Node.js installé avec nvm et NPM à jour.
 
-## Install Cloud9  
-Install an old version of node.js in the Raspberry pi to run cloud9.  
+## Installer Cloud9  
+Installez une ancienne version de node.js sur le Raspberry pi pour démarrer cloud9.  
 `nvm install 0.8.22`
 
-Get cloud9 from github.  
+Téléchargez cloud9 via github.  
 `git clone https://github.com/ajaxorg/cloud9.git`
 
-Get cloud9 from github.  
+Installez les sous-modules de cloud9.  
 `cd cloud9`  
 `npm install`  
-**Wait a very long time...**  
+**Vous pouvez attendre un très long moment...**  
 
-## Check if it works  
+## Vérifier que tout fonctionne  
 Get the Raspberry pi IP address to access via another computer (for me it's `192.168.0.15`)  
 `ifconfig wlan0`  
 
