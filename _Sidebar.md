@@ -1,3 +1,5 @@
+_**[Video Youtube](https://www.youtube.com/watch?v=UrUirVYByGI&list=UUjuJiG9FyjWIf1TcEAnQV7A)**_
+
 ## Summary (English)
 1. [Home](https://github.com/blobsmith/raspberryTestNode/wiki)
 1. [Raspberry pi sd card installation from Windows (Raspbian installation)](https://github.com/blobsmith/raspberryTestNode/wiki/Raspberry-pi-sd-card-installation-from-Windows)
