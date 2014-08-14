@@ -7,10 +7,12 @@
 `sudo apt-get upgrade`  
 **Wait a very long time...**  
 
-## Install npm (Node packaged modules, [https://www.npmjs.org/](https://www.npmjs.org/))  
+## Install npm  
+_(Node packaged modules, [https://www.npmjs.org/](https://www.npmjs.org/))_   
 `sudo apt-get install npm`  
 
-## Install nvm (Node Version Manager, [https://github.com/creationix/nvm](https://github.com/creationix/nvm))
+## Install nvm  
+_(Node Version Manager, [https://github.com/creationix/nvm](https://github.com/creationix/nvm))_  
 `git clone https://github.com/creationix/nvm.git ~/.nvm`  
 `sudo nano ~/.bashrc`  
 Add the line "source ~/.nvm/nvm.sh" at the end of the file.  
