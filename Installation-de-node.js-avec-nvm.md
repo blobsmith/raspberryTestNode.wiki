@@ -36,8 +36,8 @@ Doit retourner la version de npm installé. (pour moi 1.1.4)
 Doit retourner la version de nvm installé. (pour moi 0.13.1)
 
 ## Installer Node.js
-You can see all available version of node js at this url [http://nodejs.org/dist/](http://nodejs.org/dist/).   When you click on [http://nodejs.org/dist/v0.10.26/](http://nodejs.org/dist/v0.10.26/), you can see that it was compiled for the raspberry pi (you can see the file: `node-v0.10.26-linux-arm-pi.tar.gz`).   
+Vous pouvez voir toutes les versions de node.js à cette url [http://nodejs.org/dist/](http://nodejs.org/dist/).   Quant vous cliquez sur [http://nodejs.org/dist/v0.10.26/](http://nodejs.org/dist/v0.10.26/), Vous pouvez voir que cette version a été compilé pour Raspberry pi par la présence du fichier `node-v0.10.26-linux-arm-pi.tar.gz`.   
 
-Install node.js recent version to upgrade npm.  
+Installez une version récente de node.js pour mettre à jour npm.  
 `nvm install 0.10.26`  
 `npm update -g npm`  
