@@ -28,10 +28,10 @@ Download the last version of nvm from github and put it in the folder `.nvm`.
 
 ## Check if installation work
 `npm -v`  
-Should return you version of npm installed. (for me 1.1.4)  
+Should return the version of npm installed. (for me 1.1.4)  
 
 `nvm --version`  
-Should return you version of nvm installed. (for me 0.13.1)
+Should return the version of nvm installed. (for me 0.13.1)
 
 ## Install Node.js
 You can see all available version of node js at this url [http://nodejs.org/dist/](http://nodejs.org/dist/).   When you click on [http://nodejs.org/dist/v0.10.26/](http://nodejs.org/dist/v0.10.26/), you can see that it was compiled for the raspberry pi (you can see the file: `node-v0.10.26-linux-arm-pi.tar.gz`).   
