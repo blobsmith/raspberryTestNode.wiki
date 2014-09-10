@@ -50,4 +50,4 @@ Vous devriez voir inscrit au démarrage du raspberry pi la phrase,
 
 Après redémarrage vous pouvez accéder à cloud9 via l'url
 `http://192.168.0.15:3131`
-(192.168.0.15 étant l'ip de mon raspberry pi sur mon réseau local)
+(192.168.0.15 étant l'ip de mon raspberry pi sur mon réseau local)  
