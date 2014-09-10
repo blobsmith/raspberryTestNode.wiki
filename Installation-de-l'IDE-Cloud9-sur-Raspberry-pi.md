@@ -16,7 +16,7 @@ Installez les sous-modules de cloud9.
 **Vous pouvez attendre un très long moment...**  
 
 ## Vérifier que tout fonctionne  
-Récupérez l'adresse IP du Raspberry pi pour pouvoir y accéder à travers le réseau via via un autre ordinateur   
+Récupérez l'adresse IP du Raspberry pi pour pouvoir y accéder à travers le réseau via un autre ordinateur
 `ifconfig wlan0`  
 (pour moi c'est `192.168.0.15`)  
 
