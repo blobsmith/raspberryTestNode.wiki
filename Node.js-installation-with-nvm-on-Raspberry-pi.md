@@ -7,16 +7,11 @@
 `sudo apt-get upgrade`  
 **Wait a very long time...**  
 
-## Install npm  
-_(Node packaged modules, [https://www.npmjs.org/](https://www.npmjs.org/))_  
- 
-`sudo apt-get install npm`  
-
 ## Install nvm  
 _(Node Version Manager, [https://github.com/creationix/nvm](https://github.com/creationix/nvm))_  
 
 Download the last version of nvm from github and put it in the folder `.nvm`.  
-`git clone https://github.com/creationix/nvm.git ~/.nvm`  
+`git clone https://github.com/creationix/nvm.git ~/.nvm && cd ~/.nvm && git checkout v0.25.4`  
 
 `sudo nano ~/.bashrc`  
 **You have to add the line `source ~/.nvm/nvm.sh` at the end of this file.**  
@@ -27,11 +22,8 @@ Download the last version of nvm from github and put it in the folder `.nvm`.
 `sudo reboot`  
 
 ## Check if installation work
-`npm -v`  
-Should return the version of npm installed. (for me 1.1.4)  
-
 `nvm --version`  
-Should return the version of nvm installed. (for me 0.13.1)
+Should return the version of nvm installed. (for me 0.25.4)
 
 ## Install Node.js
 You can see all available version of node js at this url [http://nodejs.org/dist/](http://nodejs.org/dist/).   When you click on [http://nodejs.org/dist/v0.10.26/](http://nodejs.org/dist/v0.10.26/), you can see that it was compiled for the raspberry pi (you can see the file: `node-v0.10.26-linux-arm-pi.tar.gz`).   
