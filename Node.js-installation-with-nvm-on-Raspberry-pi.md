@@ -40,5 +40,5 @@ $ nvm use 8.11.4
 $ nvm use --lts
 
 # then update npm
-$ npm -g npm@latest --allow-root --unsafe-perm 
+$ npm -g install npm@latest --allow-root --unsafe-perm 
 ```
