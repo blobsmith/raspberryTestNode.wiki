@@ -3,31 +3,42 @@
 * An internet access.
 
 ## Update Raspbian
-`sudo apt-get update`  
-`sudo apt-get upgrade`  
+```
+$ sudo apt update -y && sudo apt upgrade -y
+```
 **Wait a very long time...**  
 
 ## Install nvm  
 _(Node Version Manager, [https://github.com/creationix/nvm](https://github.com/creationix/nvm))_  
 
-Download the last version of nvm from github and put it in the folder `.nvm`.  
-`git clone https://github.com/creationix/nvm.git ~/.nvm && cd ~/.nvm && git checkout v0.25.4`  
-
-`sudo nano ~/.bashrc`  
-**You have to add the line `source ~/.nvm/nvm.sh` at the end of this file.**  
-
-`sudo nano ~/.profile`  
-**You have to add the line `source ~/.nvm/nvm.sh` at the end of this file.**  
-
-`sudo reboot`  
+Execute following commands: 
+```
+$ git clone https://github.com/creationix/nvm.git ~/.nvm
+$ sudo echo "source ~/.nvm/nvm.sh" >> ~/.bashrc && sudo echo "source ~/.nvm/nvm.sh" >> ~/.profile
+```
+Exit all terminals and/or ssh sessions and open a new one.
 
 ## Check if installation work
-`nvm --version`  
+`$ nvm --version`  
 Should return the version of nvm installed. (for me 0.25.4)
 
 ## Install Node.js
 You can see all available version of node js at this url [http://nodejs.org/dist/](http://nodejs.org/dist/).   When you click on [http://nodejs.org/dist/v0.10.26/](http://nodejs.org/dist/v0.10.26/), you can see that it was compiled for the raspberry pi (you can see the file: `node-v0.10.26-linux-arm-pi.tar.gz`).   
 
-Install node.js recent version to upgrade npm.  
-`nvm install 0.10.26`  
-`npm update -g npm`  
+Install node.js and upgrade npm by running these commands:
+
+```bash
+$ nvm install 8.11.4 
+
+# Or this (for latest LTS version)
+$ nvm install --lts
+
+# Switch to installed node version
+$ nvm use 8.11.4 
+
+# Or switch to LTS
+$ nvm use --lts
+
+# then update npm
+$ npm -g npm@latest --allow-root --unsafe-perm 
+```
